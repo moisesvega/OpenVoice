@@ -1,0 +1,6 @@
+[tools]
+python = "3.9"
+
+[tasks]
+setup = "pip install -r requirements_hf.txt"
+demo = "python3 app.py"
